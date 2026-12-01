@@ -1,7 +1,13 @@
+venv/
 .venv/
 __pycache__/
 *.py[cod]
 *$py.class
+.env
+secrets.toml
+.streamlit/secrets.toml
 *.db
+*.sqlite
+uploads/
 .DS_Store
 Thumbs.db
