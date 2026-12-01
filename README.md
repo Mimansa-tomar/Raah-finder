@@ -1,6 +1,8 @@
 # RAAH FINDER 🧭
 Career Path Recommender for College Students: time-first, direction-based, with a 3D path-finding roadmap.
 
+**Live App:** [RAAH FINDER · Streamlit](https://raah-finder-brvkamapqjwhullalbnibx.streamlit.app/)
+
 ## Run
 ```
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
